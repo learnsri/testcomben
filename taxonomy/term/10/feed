@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0" xml:base="https://www.ac.lk/">
+  <channel>
+    <title>Kubernetes</title>
+    <link>https://www.ac.lk/</link>
+    <description/>
+    <language>en-gb</language>
+    
+    <item>
+  <title>Workshop on Containerization (Dockers and Kubernetes) and the Annual NOC Meeting</title>
+  <link>https://www.ac.lk/node/53</link>
+  <description>&lt;span&gt;Workshop on Containerization (Dockers and Kubernetes) and the Annual NOC Meeting&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;aparna&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;time datetime="2024-05-14T15:21:30+05:30" title="Tuesday, May 14, 2024 - 15:21"&gt;Tue, 05/14/2024 - 15:21&lt;/time&gt;
+&lt;/span&gt;
+</description>
+  <pubDate>Tue, 14 May 2024 09:51:30 +0000</pubDate>
+    <dc:creator>aparna</dc:creator>
+    <guid isPermaLink="false">53 at https://www.ac.lk</guid>
+    </item>
+
+  </channel>
+</rss>
